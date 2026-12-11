@@ -50,6 +50,47 @@
             </section>
             
             <h2 id="projectstitle" class="generalh2title">Projects</h2>
+            
+            <section class="project1 flexreversewrap">
+                <div class="project1div1 orbital-showcase">
+                    <button id="back-orbital" class="showcase-buttons" type="button" aria-label="Previous Orbital project image" disabled>&#8592;</button>
+                    <a href="new_projects/Orbital_project/photos_case_studies/elliptical_nummeric.png" target="_blank" rel="noopener">
+                        <img id="orbital-photo-1" src="new_projects/Orbital_project/photos_case_studies/elliptical_nummeric.png" alt="Numerical elliptical orbit simulation">
+                        <img id="orbital-photo-2" src="new_projects/Orbital_project/photos_case_studies/elliptical_analytical.png" class="showcase-image-hidden" alt="Analytical elliptical orbit solution">
+                        <img id="orbital-photo-3" src="new_projects/Orbital_project/photos_case_studies/hyperbolic_numeric.png" class="showcase-image-hidden" alt="Numerical hyperbolic trajectory simulation">
+                        <img id="orbital-photo-4" src="new_projects/Orbital_project/photos_case_studies/hyperbolic_analytical.png" class="showcase-image-hidden" alt="Analytical hyperbolic trajectory solution">
+                    </a>
+                    <button id="forw-orbital" class="showcase-buttons" type="button" aria-label="Next Orbital project image">&#8594;</button>
+                </div>
+
+                <div class="project1div2">
+                    <div>
+                        <h3>Orbital Mechanics Project</h3>
+                        <p>
+                            This project studies two-body orbital motion using both analytical (through a Python object-oriented program) and numerical methods.
+                            The Python implementation calculates circular, elliptical, parabolic, and hyperbolic trajectories
+                            from classical orbital elements. MATLAB solves the two-body equations numerically with
+                            <code>ode45</code> and compares inertial-frame motion with relative motion.
+                            The gallery includes numerical and analytical elliptical and hyperbolic case studies.
+                            Currently working to add more functions.
+                        </p>
+                        <details class="project-findings">
+                            <summary>Project findings and challenges</summary>
+                            <div>
+                                <p><strong>Key findings:</strong> The analytical and numerical models produced matching elliptical shapes and trajectory dimensions. The hyperbolic case required matching the numerical position at a 90-degree true anomaly; the resulting path reached the expected asymptotic behavior.</p>
+                                <p><strong>Challenges:</strong> Converting between orbital-element formulas and inertial-frame position/velocity, preserving consistent SI units, and manually calibrating the hyperbolic eccentricity. Numerical stability was addressed with tight <code>ode45</code> tolerances of 1e-9 relative and 1e-11 absolute.</p>
+                                <p><strong>Result:</strong> Elliptical and hyperbolic cases can be compared across independent analytical Python and numerical MATLAB implementations, while differences in coordinate orientation do not change the physical shape.</p>
+                            </div>
+                        </details>
+                        <span class="project-links">
+                            <a href="https://github.com/juan12425/Orbital-Project/blob/main/README.md" target="_blank" rel="noopener">Read project documentation</a>
+                            &nbsp;&middot;&nbsp;
+                            <a href="https://github.com/juan12425/Orbital-Project" target="_blank" rel="noopener">View repository</a>
+                        </span>
+                    </div>
+                </div>
+            </section>
+
 
             <section class="project1 flexnormalwrap">
                 <div class="project1div2">
@@ -144,6 +185,7 @@
                    <button id="forw-gofest" class="showcase-buttons" type="button" aria-label="Next GoFest image">&#8594;</button>
                </div>
             </section>
+
 
             <section class="project1 flexnormalwrap">
                <div class="project1div2">

@@ -930,6 +930,38 @@ main:not(.certificate-page){
     text-underline-offset: 3px;
 }
 
+.project-findings{
+    margin: 1.25rem 0;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.project-findings summary{
+    padding: 0.85rem 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.project-findings > div{
+    display: block;
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0 1rem 0.75rem;
+    border-top: 1px solid var(--line);
+}
+
+.project-findings p{
+    width: 100%;
+    margin-top: 0.75rem;
+    line-height: 1.65;
+}
+
+.project-links{
+    display: block;
+}
+
 .showcase-buttons{
     position: absolute;
     z-index: 1;
@@ -951,6 +983,7 @@ main:not(.certificate-page){
 #back-hb,
 #back-trattoria,
 #back-gofest,
+#back-orbital,
 #back-mixer{
     left: 0.75rem;
 }
@@ -959,6 +992,7 @@ main:not(.certificate-page){
 #forw-hb,
 #forw-trattoria,
 #forw-gofest,
+#forw-orbital,
 #forw-mixer{
     right: 0.75rem;
 }

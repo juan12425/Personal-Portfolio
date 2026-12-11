@@ -11,6 +11,10 @@ function showPhoto(type, direction) {
     currentPhoto.style.display = "none";
     currentPhoto.pause?.();
     nextPhoto.style.display = "block";
+    const photoLink = nextPhoto.closest("a");
+    if (photoLink) {
+        photoLink.href = nextPhoto.currentSrc || nextPhoto.src;
+    }
     state.count = nextNumber;
     document.getElementById(`back-${type}`).disabled = nextNumber === 1;
     document.getElementById(`forw-${type}`).disabled = nextNumber === state.limit;
@@ -44,6 +48,13 @@ function initializeShowcase(type, limit) {
     }
 
     generalCount[type] = { count: 1, limit };
+    const firstPhoto = document.getElementById(`${type}-photo-1`);
+    if (firstPhoto) {
+        const photoLink = firstPhoto.closest("a");
+        if (photoLink) {
+            photoLink.href = firstPhoto.currentSrc || firstPhoto.src;
+        }
+    }
     backButton.addEventListener("click", () => showPhoto(type, -1));
     forwardButton.addEventListener("click", () => showPhoto(type, 1));
 }
@@ -64,4 +75,5 @@ function initializeVideoShowcase(type, limit) {
 initializeShowcase("trattoria", 3);
 initializeShowcase("ttb", 2);
 initializeShowcase("gofest", 4);
+initializeShowcase("orbital", 4);
 initializeVideoShowcase("mixer", 3);
